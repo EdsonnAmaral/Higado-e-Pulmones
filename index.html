@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hígado y Pulmones Sanos - Remedios Naturales</title>
+    <meta name="description" content="Remedios Naturales que Transforman tu Salud. Descubre cómo limpiar tu hígado y pulmones con ingredientes naturales cotidianos.">
+    
+    <!-- Meta Tags SEO & Redes Sociales -->
+    <meta property="og:title" content="Hígado y Pulmones Sanos">
+    <meta property="og:description" content="Remedios Naturales que Transforman tu Salud. Descubre el método del Dr. Ramón Herrera.">
+    <meta property="og:image" content="img/ebook-cover.png">
+    <meta property="og:url" content="https://higadoypulmones.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #1A5C38;
+            --accent: #C9A84C;
+            --light-green: #E8F5EE;
+            --white: #ffffff;
+            --text-dark: #333333;
+            --text-muted: #666666;
+            --danger: #d9534f;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+            padding-bottom: 70px; /* Space for the sticky CTA bar */
+        }
+        
+        section {
+            padding: 5rem 1.5rem;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        /* Utility Classes */
+        .bg-dark { background-color: var(--primary); color: var(--white); }
+        .bg-light { background-color: var(--light-green); }
+        .text-accent { color: var(--accent); }
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+        .font-bold { font-weight: 700; }
+        
+        h1, h2, h3 {
+            line-height: 1.3;
+            margin-bottom: 1.5rem;
+        }
+        
+        h1 { font-size: 2.2rem; font-weight: 700; text-align: center; }
+        h2 { font-size: 1.85rem; font-weight: 700; text-align: center; }
+        
+        /* Minimal Sticky Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(26, 92, 56, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 2px solid var(--accent);
+            padding: 0.75rem 1.5rem;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-weight: 700;
+            color: var(--white);
+            font-size: 1.1rem;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        
+        nav a:hover {
+            color: var(--accent);
+        }
+        
+        /* 3D Book Mockup */
+        .book-mockup-container {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+        
+        .book-mockup {
+            width: 260px;
+            height: 380px;
+            position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-20deg);
+            background: #f7f7f7;
+            border-radius: 2px 10px 10px 2px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1.5rem;
+            color: #888;
+            transition: all 0.3s ease;
+            box-shadow: -10px 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .book-mockup img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 2px 10px 10px 2px;
+        }
+        
+        .book-mockup:hover {
+            transform: rotateY(-12deg) scale(1.02);
+        }
+        
+        /* Spine & Pages 3D details */
+        .book-mockup.has-image {
+            box-shadow: -20px 20px 30px rgba(0,0,0,0.4),
+                        0 0 30px rgba(201,168,76,0.5); /* Golden glow */
+        }
+        
+        .book-mockup.has-image::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 0;
+            width: 20px;
+            height: 100%;
+            background: linear-gradient(to right, #113a23, #1A5C38);
+            transform-origin: right;
+            transform: rotateY(-90deg);
+            border-radius: 4px 0 0 4px;
+            box-shadow: inset 4px 0 10px rgba(0,0,0,0.4);
+        }
+        
+        .book-mockup.has-image::after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            top: 2%;
+            width: 10px;
+            height: 96%;
+            background: linear-gradient(to right, #eee, #fff);
+            transform-origin: left;
+            transform: rotateY(90deg);
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .book-placeholder-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #ccc;
+            width: 100%;
+            height: 100%;
+            padding: 1rem;
+            border-radius: 6px;
+        }
+        
+        /* Checkmarks */
+        .checkmark-list {
+            list-style: none;
+            margin-top: 1.5rem;
+            text-align: left;
+        }
+        
+        .checkmark-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+        }
+        
+        .checkmark-list li::before {
+            content: '✦';
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 1.25rem;
+        }
+        
+        /* Modern Video Wrapper with Golden Glow */
+        .video-wrapper-modern {
+            position: relative;
+            max-width: 320px;
+            margin: 2.5rem auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5), 
+                        0 0 25px rgba(201, 168, 76, 0.25);
+            border: 3px solid var(--accent);
+            overflow: hidden;
+            background: #000;
+        }
+        
+        .video-container-vertical {
+            position: relative;
+            padding-bottom: 177.78%; /* 9:16 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+        }
+        
+        .video-container-vertical iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        /* Warning Badge for Video */
+        .vsl-alert {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: rgba(201,168,76,0.15);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Columns */
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        @media (min-width: 768px) {
+            .columns { grid-template-columns: 1fr 1fr; }
+            h1 { font-size: 2.75rem; }
+            h2 { font-size: 2.25rem; }
+            nav { display: block; }
+        }
+        
+        @media (max-width: 767px) {
+            nav { display: none; }
+        }
+        
+        /* Ingredients */
+        .ingredients-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2.5rem 0;
+        }
+        
+        .ingredient-item {
+            background-color: rgba(201,168,76,0.1);
+            border: 1px solid rgba(201,168,76,0.4);
+            padding: 0.75rem 1.25rem;
+            border-radius: 30px;
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .ingredient-item:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            transform: scale(1.05);
+        }
+        
+        /* Testimonials */
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            border-top: 5px solid var(--accent);
+            text-align: left;
+            position: relative;
+        }
+        
+        .testimonial-card::after {
+            content: '”';
+            font-size: 8rem;
+            color: rgba(201,168,76,0.15);
+            position: absolute;
+            right: 20px;
+            bottom: -20px;
+            line-height: 1;
+            font-family: serif;
+        }
+        
+        .testimonial-text { font-style: italic; margin-bottom: 1.5rem; font-size: 1.1rem; color: #444; position: relative; z-index: 1; }
+        .testimonial-author { font-weight: 700; color: var(--primary); font-size: 1.1rem; }
+        
+        /* Value Stack */
+        .value-stack {
+            background-color: rgba(0,0,0,0.2);
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin: 3rem auto;
+            border: 1px solid rgba(201,168,76,0.4);
+            max-width: 600px;
+        }
+        
+        .price-strike { text-decoration: line-through; color: #aaa; font-size: 1.25rem; }
+        .price-final { font-size: 3.5rem; font-weight: 700; color: var(--accent); margin: 0.5rem 0 1.5rem; line-height: 1; }
+        
+        /* Urgency Countdown Timer */
+        .timer-container {
+            background: rgba(217, 83, 79, 0.1);
+            border: 1px solid var(--danger);
+            color: #ff6b6b;
+            padding: 0.75rem;
+            border-radius: 6px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .timer-time {
+            font-family: monospace;
+            font-weight: 700;
+            background: var(--danger);
+            color: white;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            margin-left: 0.5rem;
+        }
+        
+        /* FAQ Accordion Section */
+        .faq-section {
+            background-color: var(--white);
+            color: var(--text-dark);
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #ddd;
+            padding: 1.5rem 0;
+            text-align: left;
+        }
+        
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            transition: transform 0.3s;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, margin-top 0.3s;
+            color: #555;
+            font-size: 1.05rem;
+        }
+        
+        .faq-item.active .faq-answer {
+            margin-top: 1rem;
+            max-height: 200px; /* adjust as needed */
+        }
+        
+        .faq-item.active .faq-question::after {
+            content: '−';
+            transform: rotate(180deg);
+        }
+        
+        /* Floating / Sticky Purchase Bar */
+        .sticky-cta-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(26, 92, 56, 0.98);
+            border-top: 2px solid var(--accent);
+            padding: 0.75rem 1.5rem;
+            z-index: 9999;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transform: translateY(100%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .sticky-cta-bar.visible {
+            transform: translateY(0);
+        }
+        
+        .sticky-info {
+            display: flex;
+            flex-direction: column;
+            color: var(--white);
+            text-align: left;
+        }
+        
+        .sticky-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        
+        .sticky-price {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        
+        .btn-sticky-buy {
+            background-color: var(--accent);
+            color: var(--primary);
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        
+        .btn-sticky-buy:hover {
+            transform: scale(1.05);
+            background-color: #dcb858;
+        }
+        
+        /* UI Elements & Controls */
+        .upload-input { display: none; }
+        .btn-upload {
+            background-color: var(--accent);
+            color: var(--primary);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 1rem;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: opacity 0.2s;
+        }
+        .btn-upload:hover { opacity: 0.9; }
+        
+        .cta-container { text-align: center; margin-top: 2rem; }
+        
+        footer {
+            background-color: #111;
+            color: #777;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="#hero" class="logo">Hígado & Pulmones <span>Sanos</span></a>
+            <nav>
+                <a href="#pain-points">Síntomas</a>
+                <a href="#vsl">Video</a>
+                <a href="#story">Detalles</a>
+                <a href="#whats-inside">Recetas</a>
+                <a href="#testimonials">Opiniones</a>
+                <a href="#faq">Preguntas</a>
+                <a href="#offer" class="text-accent">Comprar Ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. HERO -->
+    <section id="hero" class="bg-light">
+        <div class="container">
+            <h1>Tu Hígado y Tus Pulmones Están Enviando Señales de Alerta. <br><span class="text-accent" style="color: var(--primary);">¿Las Estás Ignorando?</span></h1>
+            <p class="text-center" style="font-size: 1.25rem; margin-top: 1.5rem; color: #555; max-width: 800px; margin-left: auto; margin-right: auto;">Miles de personas conviven con fatiga crónica, digestión lenta y dificultad para respirar sin saber que la causa está en dos órganos que casi nadie cuida: el hígado y los pulmones.</p>
+            
+            <div class="book-mockup-container">
+                <!-- Check for uploaded image or static local file -->
+                <div class="book-mockup has-image" id="bookCoverMockup" onclick="document.getElementById('coverUpload').click()">
+                    <!-- If static image is present, it will load. If not, the onerror fallback displays the upload screen. -->
+                    <img id="bookCoverImage" src="img/ebook-cover.png" alt="Portada Ebook Hígado y Pulmones" onerror="handleImageError(this)">
+                    <div class="book-placeholder-inner" id="bookPlaceholder" style="display: none;">
+                        <p style="font-weight: 600;">[UPLOAD EBOOK COVER HERE]</p>
+                        <p style="font-size: 0.85rem; margin-top: 0.5rem; font-weight: normal;">Haz clic para subir la imagen (jpg, png)</p>
+                    </div>
+                </div>
+                <input type="file" id="coverUpload" class="upload-input" accept="image/*">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PAIN POINTS -->
+    <section id="pain-points" class="bg-dark">
+        <div class="container">
+            <h2>¿Te identificas con alguno de estos síntomas?</h2>
+            <div style="max-width: 700px; margin: 0 auto;">
+                <ul class="checkmark-list">
+                    <li>Te despiertas cansado aunque hayas dormido bien</li>
+                    <li>Tu digestión es lenta, con gases e hinchazón frecuente</li>
+                    <li>Tienes tos que no desaparece hace semanas</li>
+                    <li>Sientes presión o peso en el pecho al hacer esfuerzo mínimo</li>
+                    <li>Tu piel ha perdido brillo y aparecen manchas sin explicación</li>
+                    <li>Sientes un cansancio profundo que el café ya no resuelve</li>
+                    <li>Tienes dolor o presión bajo las costillas del lado derecho</li>
+                </ul>
+                <p class="text-center text-accent" style="margin-top: 2.5rem; font-size: 1.4rem; font-weight: 700;">Si marcaste 2 o más... necesitas leer esto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. VSL VIDEO -->
+    <section id="vsl" style="background-color: #1a1a1a; color: white;">
+        <div class="container">
+            <div class="text-center">
+                <span class="vsl-alert">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                    Recomendado: Mira este video con volumen
+                </span>
+            </div>
+            <h3 class="text-center" style="font-weight: 400; font-size: 1.3rem; max-width: 700px; margin: 0 auto 1rem; line-height: 1.5;">Antes de continuar, mira este video. Lo que vas a descubrir puede cambiar tu salud para siempre.</h3>
+            
+            <div class="video-wrapper-modern">
+                <div class="video-container-vertical" id="videoContainer">
+                    <iframe src="https://www.youtube.com/embed/YTy-j8SCb-8?autoplay=1&mute=1&loop=1&playlist=YTy-j8SCb-8&controls=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <!-- HOTMART WIDGET -->
+                <script type="text/javascript">
+                  function importHotmart(){ 
+                    var imported = document.createElement('script'); 
+                    imported.src = 'https://static.hotmart.com/checkout/widget.min.js'; 
+                    document.head.appendChild(imported); 
+                    var link = document.createElement('link'); 
+                    link.rel = 'stylesheet'; 
+                    link.type = 'text/css'; 
+                    link.href = 'https://static.hotmart.com/css/hotmart-fb.min.css'; 
+                    document.head.appendChild(link); 
+                  } 
+                  importHotmart(); 
+                </script>
+                <a onclick="return false;" href="https://pay.hotmart.com/B106846665A?checkoutMode=2" class="hotmart-fb hotmart__button-checkout">
+                    <img src='https://static.hotmart.com/img/btn-buy-green.png' alt="Comprar Ahora" style="max-width: 100%;">
+                </a>
+                <p style="font-size: 0.9rem; color: #bbb; margin-top: 1.5rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Pago 100% seguro • Acceso inmediato • Garantía de 7 días
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CURIOSITY / STORY -->
+    <section id="story" class="bg-light">
+        <div class="container" style="max-width: 800px;">
+            <h2>Lo que nadie te explicó sobre tu fatiga y tu digestión</h2>
+            <div style="font-size: 1.15rem; color: #444; margin-top: 2rem;">
+                <p style="margin-bottom: 1.5rem;">El problema no es tu edad. No es la genética. Y definitivamente no es que "así eres tú".</p>
+                <p style="margin-bottom: 1.5rem;">El problema es que el hígado — que filtra más de 1.5 litros de sangre por minuto — está sobrecargado. Y los pulmones — que procesan 11.000 litros de aire al día — están debilitados por la contaminación, el estrés y años de alimentación incorrecta.</p>
+                <p style="margin-bottom: 1.5rem;">Cuando estos dos órganos fallan en silencio, el cuerpo entero lo siente. Pero la medicina convencional rara vez te dice cómo ayudarlos desde adentro.</p>
+                <p style="margin-bottom: 1.5rem;">La naturaleza, en cambio, dejó exactamente lo que necesitas. En tu cocina. En el mercado más cercano. En plantas que llevan siglos usándose con resultados documentados.</p>
+                <p style="font-weight: 700; color: var(--primary); font-size: 1.25rem;">Lo que descubrirás en este ebook no es un secreto. Es información que simplemente nadie te había reunido en un solo lugar, de forma clara y lista para aplicar hoy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WHAT'S INSIDE -->
+    <section id="whats-inside">
+        <div class="container">
+            <h2>¿Qué vas a encontrar dentro?</h2>
+            
+            <div class="columns">
+                <div class="column">
+                    <h3 style="text-align: left; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; display: inline-block;">HÍGADO:</h3>
+                    <ul class="checkmark-list" style="margin-top: 1.5rem;">
+                        <li>Las 5 señales que indican que tu hígado está sobrecargado</li>
+                        <li>Los 3 alimentos que lo dañan silenciosamente todos los días</li>
+                        <li>Técnica de hidratación hepática (simple y gratuita)</li>
+                        <li><strong>Receta 1:</strong> Agua de limón con cúrcuma y jengibre — depura y desinflama en 21 días</li>
+                        <li><strong>Receta 2:</strong> Té de diente de león con miel — regenera las células del hígado</li>
+                        <li><strong>Receta 3:</strong> Jugo verde de manzana, pepino y perejil — alcalinizante y antiinflamatorio</li>
+                        <li><strong>Receta 4:</strong> Infusión de alcachofa con menta — estimula la bilis y mejora la digestión de grasas</li>
+                    </ul>
+                </div>
+                
+                <div class="column">
+                    <h3 style="text-align: left; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem; display: inline-block;">PULMONES:</h3>
+                    <ul class="checkmark-list" style="margin-top: 1.5rem;">
+                        <li>Las 5 señales de pulmones debilitados que se confunden con simple cansancio</li>
+                        <li>Técnica de respiración profunda en 5 pasos para fortalecer los bronquios desde cero</li>
+                        <li>Los alimentos aliados que la mayoría ignora</li>
+                        <li><strong>Receta 1:</strong> Jarabe de cebolla con miel y limón — expectorante natural más potente que muchos jarabes farmacéuticos</li>
+                        <li><strong>Receta 2:</strong> Té de orégano con ajo — antimicrobiano que combate infecciones respiratorias</li>
+                        <li><strong>Receta 3:</strong> Infusión de eucalipto con jengibre — descongestionante profundo de bronquios</li>
+                        <li><strong>Receta 4:</strong> Batido de jengibre, piña y cúrcuma — antiinflamatorio pulmonar con bromelina</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INGREDIENTS TEASER -->
+    <section id="ingredients" class="bg-dark">
+        <div class="container text-center">
+            <h2 style="max-width: 700px; margin: 0 auto;">Ingredientes que ya tienes en casa (o que cuestan menos de $2)</h2>
+            
+            <div class="ingredients-grid">
+                <span class="ingredient-item">Limón</span>
+                <span class="ingredient-item">Cúrcuma</span>
+                <span class="ingredient-item">Jengibre</span>
+                <span class="ingredient-item">Miel</span>
+                <span class="ingredient-item">Cebolla</span>
+                <span class="ingredient-item">Ajo</span>
+                <span class="ingredient-item">Perejil</span>
+                <span class="ingredient-item">Diente de León</span>
+                <span class="ingredient-item">Eucalipto</span>
+                <span class="ingredient-item">Alcachofa</span>
+                <span class="ingredient-item">Manzana Verde</span>
+                <span class="ingredient-item">Piña</span>
+            </div>
+            
+            <p style="font-size: 1.25rem; margin-top: 2rem; color: #fff;">No necesitas suplementos caros. No necesitas receta médica. Solo necesitas saber cómo combinarlos y cuándo tomarlos.</p>
+        </div>
+    </section>
+
+    <!-- 7. SOCIAL PROOF -->
+    <section id="testimonials" class="bg-light">
+        <div class="container" style="max-width: 800px;">
+            <h2>Lo que dicen quienes ya lo aplicaron</h2>
+            
+            <div style="margin-top: 3rem;">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Llevaba meses con fatiga y digestión lenta. A los 10 días de tomar el agua de cúrcuma en ayunas ya me sentía diferente. No puedo creer que algo tan simple funcione tan bien."</p>
+                    <p class="testimonial-author">María G., 52 años, México</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Tenía tos crónica hace casi un año. El jarabe de cebolla con miel me pareció raro al principio, pero en 5 días la tos había reducido más del 70%. Lo recomendé a toda mi familia."</p>
+                    <p class="testimonial-author">Carlos R., 47 años, Colombia</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Me sorprendió lo completo que es. Pensé que iba a ser otro ebook genérico pero tiene información real y recetas que realmente se pueden hacer. Ya lo aplico con mis nietos también."</p>
+                    <p class="testimonial-author">Rosa T., 61 años, Perú</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. AUTHOR -->
+    <section id="author">
+        <div class="container text-center">
+            <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #eee; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; cursor: pointer; overflow: hidden; border: 4px solid var(--primary); box-shadow: 0 10px 20px rgba(0,0,0,0.1);" onclick="document.getElementById('authorUpload').click()">
+                 <img id="authorImage" src="img/author.png" style="width: 100%; height: 100%; object-fit: cover;" onerror="handleAuthorImageError(this)">
+                 <span id="authorPlaceholderText" style="font-size: 0.8rem; color: #888; font-weight: 600; padding: 1rem; display: none;">[UPLOAD<br>AUTHOR<br>PHOTO]</span>
+            </div>
+            <input type="file" id="authorUpload" class="upload-input" accept="image/*">
+
+            <h2 style="margin-bottom: 0.5rem; color: var(--primary);">Dr. Ramón Herrera</h2>
+            <p style="font-weight: 700; color: var(--accent); font-size: 1.2rem; margin-bottom: 1.5rem;">Naturópata y Especialista en Medicina Natural</p>
+            <p style="max-width: 650px; margin: 0 auto 1.5rem; font-size: 1.1rem; color: #444;">Más de 15 años ayudando a personas a recuperar su salud a través de la alimentación y los remedios naturales.</p>
+            <p style="font-style: italic; max-width: 650px; margin: 0 auto; color: #666; font-size: 1.1rem; line-height: 1.8;">"Creo que el cuerpo tiene todo lo que necesita para sanarse. Mi trabajo es darte las herramientas correctas."</p>
+        </div>
+    </section>
+
+    <!-- 9. OFFER REVEAL -->
+    <section id="offer" class="bg-dark text-center">
+        <div class="container">
+            <div class="timer-container">
+                ⏳ La oferta especial de lanzamiento expira en: <span id="urgency-timer" class="timer-time">15:00</span>
+            </div>
+            
+            <h2 class="text-accent" style="font-size: 2.5rem; margin-bottom: 1rem;">Todo esto por menos de lo que cuesta un café</h2>
+            
+            <div class="value-stack text-left">
+                <ul class="checkmark-list" style="margin-top: 0; color: white;">
+                    <li style="margin-bottom: 1.2rem;">Ebook completo "Hígado y Pulmones Sanos" — <strong class="text-accent">Valor: $27</strong></li>
+                    <li style="margin-bottom: 1.2rem;">8 recetas funcionales paso a paso — <strong class="text-accent">Valor: $15</strong></li>
+                    <li style="margin-bottom: 1.2rem;">Guía de señales de alerta hepática y pulmonar — <strong class="text-accent">Valor: $12</strong></li>
+                    <li style="margin-bottom: 1.2rem;">Técnica de respiración profunda — <strong class="text-accent">Valor: $8</strong></li>
+                    <li style="margin-bottom: 1.2rem;">Acceso inmediato + descarga permanente — <strong class="text-accent">Valor: $5</strong></li>
+                </ul>
+                
+                <div style="border-top: 1px solid rgba(255,255,255,0.2); margin-top: 2rem; padding-top: 2rem; text-align: center;">
+                    <p style="font-size: 1.3rem; margin-bottom: 0.5rem; color: #ddd;">Total real value: $67</p>
+                    <p class="price-strike">Precio regular: $27</p>
+                    <p class="price-final">HOY SOLO: $8.79 USD</p>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <a onclick="return false;" href="https://pay.hotmart.com/B106846665A?checkoutMode=2" class="hotmart-fb hotmart__button-checkout">
+                    <img src='https://static.hotmart.com/img/btn-buy-green.png' alt="Comprar Ahora" style="max-width: 100%;">
+                </a>
+                <p style="font-size: 0.9rem; color: #bbb; margin-top: 1.5rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg> Pago 100% seguro • Acceso inmediato • Garantía de 7 días
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. GUARANTEE -->
+    <section id="guarantee" class="text-center bg-light">
+        <div class="container">
+            <svg class="guarantee-badge" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 100px; fill: var(--accent); margin-bottom: 1.5rem;">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 6c1.4 0 2.8 1.1 2.8 2.5V11c.6 0 1.2.6 1.2 1.2v3.5c0 .7-.6 1.3-1.2 1.3H9.2c-.6 0-1.2-.6-1.2-1.3v-3.5c0-.7.6-1.3 1.2-1.3V9.5C9.2 8.1 10.6 7 12 7zm0 1c-.8 0-1.5.7-1.5 1.5V11h3V9.5C13.5 8.7 12.8 8 12 8z"/>
+            </svg>
+            <h2 style="color: var(--primary);">Garantía Total de 7 Días</h2>
+            <p style="max-width: 650px; margin: 0 auto; font-size: 1.2rem; color: #444;">Si por cualquier razón no quedas satisfecho, te devolvemos el 100% de tu dinero. Sin preguntas. Sin complicaciones. <strong style="color: var(--primary);">El riesgo es cero — tuyo.</strong></p>
+        </div>
+    </section>
+
+    <!-- 11. FAQ ACCORDION (NUEVA SECCIÓN) -->
+    <section id="faq" class="faq-section">
+        <div class="container" style="max-width: 750px;">
+            <h2>Preguntas Frecuentes</h2>
+            <p class="text-center" style="color: var(--text-muted); margin-bottom: 3rem;">Resolvemos todas tus dudas antes de ordenar</p>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">¿Cómo recibiré el ebook?</div>
+                <div class="faq-answer">
+                    El acceso es inmediato. Tan pronto como realices el pago, recibirás un correo electrónico de Hotmart con un enlace directo para descargar el ebook en formato PDF. Podrás leerlo desde tu teléfono, tablet o computadora, y guardarlo para siempre.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">¿Es seguro realizar el pago aquí?</div>
+                <div class="faq-answer">
+                    Absolutamente. Todo el procesamiento de pago se realiza a través de Hotmart, una de las plataformas de productos digitales más grandes y seguras del mundo, protegida con cifrado SSL de nivel bancario.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">¿Tengo que comprar ingredientes costosos?</div>
+                <div class="faq-answer">
+                    No. El 90% de los ingredientes recomendados en este ebook (como el limón, el jengibre, el ajo, la cebolla o la cúrcuma) ya se encuentran en tu cocina o se pueden conseguir en cualquier supermercado local por menos de $2 USD.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">¿Cómo funciona la garantía de devolución?</div>
+                <div class="faq-answer">
+                    Tienes una garantía incondicional de 7 días. Si por cualquier motivo sientes que la información no es útil para ti, simplemente nos envías un correo electrónico dentro de los primeros 7 días y Hotmart te devolverá el 100% de tu dinero inmediatamente, sin preguntas.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">¿Este libro sustituye la consulta médica?</div>
+                <div class="faq-answer">
+                    No. Este ebook tiene un propósito puramente informativo y educativo basado en la medicina tradicional y la naturopatía. No sustituye de ninguna manera el consejo médico, el diagnóstico ni el tratamiento profesional.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. FINAL CTA -->
+    <section id="final-cta" class="bg-dark text-center" style="padding-top: 5rem; padding-bottom: 5rem;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Tu salud no puede esperar otro año</h2>
+            <p style="max-width: 700px; margin: 0 auto 1.5rem; font-size: 1.2rem; color: #eee;">Cada día que pasa con el hígado sobrecargado y los pulmones debilitados es un día más de cansancio, digestión lenta y sensación de que algo no está bien.</p>
+            <p style="max-width: 700px; margin: 0 auto 3rem; font-size: 1.4rem; font-weight: 700; color: var(--accent);">La solución está a un clic. Y cuesta menos de $9.</p>
+            
+            <div class="cta-container">
+                <a onclick="return false;" href="https://pay.hotmart.com/B106846665A?checkoutMode=2" class="hotmart-fb hotmart__button-checkout">
+                    <img src='https://static.hotmart.com/img/btn-buy-green.png' alt="Comprar Ahora" style="max-width: 100%;">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 Hígado y Pulmones Sanos — Dr. Ramón Herrera</p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem; color: #555;">Este ebook tiene propósitos informativos y no reemplaza la consulta médica profesional.</p>
+    </footer>
+
+    <!-- STICKY CTA FLOATING BAR -->
+    <div class="sticky-cta-bar" id="stickyCtaBar">
+        <div class="sticky-info">
+            <span class="sticky-title">Ebook Hígado y Pulmones Sanos</span>
+            <span class="sticky-price">Solo $8.79 USD</span>
+        </div>
+        <a href="#offer" class="btn-sticky-buy">¡Obtener Ebook!</a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Image error fallbacks (so if local /img/ cover isn't found, we show the manual upload selector)
+        function handleImageError(img) {
+            img.style.display = 'none';
+            document.getElementById('bookPlaceholder').style.display = 'flex';
+            document.getElementById('bookCoverMockup').classList.remove('has-image');
+        }
+        
+        function handleAuthorImageError(img) {
+            img.style.display = 'none';
+            document.getElementById('authorPlaceholderText').style.display = 'block';
+        }
+
+        // Upload Book Cover
+        document.getElementById('coverUpload').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const mockup = document.getElementById('bookCoverMockup');
+                    document.getElementById('bookPlaceholder').style.display = 'none';
+                    const img = document.getElementById('bookCoverImage');
+                    img.src = event.target.result;
+                    img.style.display = 'block';
+                    mockup.classList.add('has-image');
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Upload Author Photo
+        document.getElementById('authorUpload').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    document.getElementById('authorPlaceholderText').style.display = 'none';
+                    const img = document.getElementById('authorImage');
+                    img.src = event.target.result;
+                    img.style.display = 'block';
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // FAQ Toggle Accordion
+        function toggleFaq(el) {
+            const faqItem = el.parentElement;
+            const allItems = document.querySelectorAll('.faq-item');
+            
+            allItems.forEach(function(item) {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-answer').style.maxHeight = null;
+                }
+            });
+            
+            faqItem.classList.toggle('active');
+            const answer = faqItem.querySelector('.faq-answer');
+            if (faqItem.classList.contains('active')) {
+                answer.style.maxHeight = answer.scrollHeight + "px";
+            } else {
+                answer.style.maxHeight = null;
+            }
+        }
+
+        // Urgency countdown timer (15 minutes reset by session)
+        function startCountdown() {
+            var timeKey = 'lh_timer_expiry';
+            var defaultDuration = 15 * 60; // 15 minutes
+            
+            var expiry = localStorage.getItem(timeKey);
+            var now = Math.floor(Date.now() / 1000);
+            
+            if (!expiry || parseInt(expiry) < now) {
+                expiry = now + defaultDuration;
+                localStorage.setItem(timeKey, expiry);
+            }
+            
+            var timerElement = document.getElementById('urgency-timer');
+            
+            var interval = setInterval(function() {
+                var currentNow = Math.floor(Date.now() / 1000);
+                var secondsLeft = parseInt(expiry) - currentNow;
+                
+                if (secondsLeft <= 0) {
+                    // Reset to another 15 minutes to keep it active
+                    expiry = currentNow + defaultDuration;
+                    localStorage.setItem(timeKey, expiry);
+                    secondsLeft = defaultDuration;
+                }
+                
+                var minutes = Math.floor(secondsLeft / 60);
+                var seconds = secondsLeft % 60;
+                
+                minutes = minutes < 10 ? '0' + minutes : minutes;
+                seconds = seconds < 10 ? '0' + seconds : seconds;
+                
+                timerElement.textContent = minutes + ':' + seconds;
+            }, 1000);
+        }
+        startCountdown();
+
+        // Sticky CTA Bar Scroll behavior
+        window.addEventListener('scroll', function() {
+            var stickyBar = document.getElementById('stickyCtaBar');
+            var heroHeight = document.getElementById('hero').offsetHeight;
+            var offerOffset = document.getElementById('offer').offsetTop;
+            var scrollPosition = window.scrollY || window.pageYOffset;
+            
+            // Show the bar after scrolling past Hero section and hide it when reaching the main pricing/offer block
+            if (scrollPosition > (heroHeight - 100) && scrollPosition < (offerOffset - 400)) {
+                stickyBar.classList.add('visible');
+            } else {
+                stickyBar.classList.remove('visible');
+            }
+        });
+
+        // Hotmart Fallback (Ensures buttons work even if the widget fails to load/is blocked by adblockers)
+        window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                var hotmartLoaded = typeof window.HotmartFit !== 'undefined' || typeof window.Hotmart !== 'undefined';
+                if (!hotmartLoaded) {
+                    console.log("Hotmart Checkout widget not loaded. Enabling direct links fallback.");
+                    var ctaButtons = document.querySelectorAll('.hotmart-fb');
+                    ctaButtons.forEach(function(button) {
+                        button.removeAttribute('onclick');
+                        button.setAttribute('target', '_blank');
+                    });
+                }
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
